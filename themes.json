@@ -1,0 +1,182 @@
+[
+  {
+    "id": "midnight_neon",
+    "name": "Midnight Neon",
+    "background": "#090a0f",
+    "text": "#ffffff",
+    "primary": "#ff0055",
+    "accent": "#00f3ff",
+    "bg_image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1000&q=80"
+  },
+  {
+    "id": "amoled_blue",
+    "name": "AMOLED Electric Blue",
+    "background": "#000000",
+    "text": "#f8fafc",
+    "primary": "#3b82f6",
+    "accent": "#38bdf8",
+    "bg_image": ""
+  },
+  {
+    "id": "royal_gold",
+    "name": "Royal Dark Gold",
+    "background": "#12100e",
+    "text": "#fafaf9",
+    "primary": "#eab308",
+    "accent": "#fde047",
+    "bg_image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1000&q=80"
+  },
+  {
+    "id": "cyberpunk_yellow",
+    "name": "Cyberpunk 2077",
+    "background": "#0d0d12",
+    "text": "#facc15",
+    "primary": "#facc15",
+    "accent": "#06b6d4",
+    "bg_image": "https://images.unsplash.com/photo-1515630278258-407f66498911?w=1000&q=80"
+  },
+  {
+    "id": "emerald_forest",
+    "name": "Emerald Matrix",
+    "background": "#04140d",
+    "text": "#ecfdf5",
+    "primary": "#10b981",
+    "accent": "#34d399",
+    "bg_image": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=1000&q=80"
+  },
+  {
+    "id": "crimson_vampire",
+    "name": "Crimson Dark",
+    "background": "#140507",
+    "text": "#fff1f2",
+    "primary": "#e11d48",
+    "accent": "#fb7185",
+    "bg_image": ""
+  },
+  {
+    "id": "dracula_purple",
+    "name": "Dracula Pro",
+    "background": "#1e1f29",
+    "text": "#f8f8f2",
+    "primary": "#bd93f9",
+    "accent": "#ff79c6",
+    "bg_image": ""
+  },
+  {
+    "id": "sunset_orange",
+    "name": "Sunset Blaze",
+    "background": "#170b05",
+    "text": "#fff7ed",
+    "primary": "#f97316",
+    "accent": "#fb923c",
+    "bg_image": "https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=1000&q=80"
+  },
+  {
+    "id": "ocean_abyss",
+    "name": "Deep Ocean",
+    "background": "#04121c",
+    "text": "#f0f9ff",
+    "primary": "#0284c7",
+    "accent": "#22d3ee",
+    "bg_image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1000&q=80"
+  },
+  {
+    "id": "nord_frost",
+    "name": "Nordic Frost",
+    "background": "#2e3440",
+    "text": "#eceff4",
+    "primary": "#88c0d0",
+    "accent": "#81a1c1",
+    "bg_image": ""
+  },
+  {
+    "id": "synthwave_80s",
+    "name": "Synthwave Retro",
+    "background": "#1a0933",
+    "text": "#ffffff",
+    "primary": "#f43f5e",
+    "accent": "#c084fc",
+    "bg_image": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1000&q=80"
+  },
+  {
+    "id": "spotify_dark",
+    "name": "Groove Green",
+    "background": "#121212",
+    "text": "#ffffff",
+    "primary": "#1db954",
+    "accent": "#1ed760",
+    "bg_image": ""
+  },
+  {
+    "id": "netflix_cinema",
+    "name": "Cinema Red",
+    "background": "#0a0a0a",
+    "text": "#ffffff",
+    "primary": "#e50914",
+    "accent": "#b81d24",
+    "bg_image": ""
+  },
+  {
+    "id": "lavender_dream",
+    "name": "Cosmic Lavender",
+    "background": "#130d1f",
+    "text": "#f5f3ff",
+    "primary": "#8b5cf6",
+    "accent": "#a78bfa",
+    "bg_image": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=1000&q=80"
+  },
+  {
+    "id": "coffee_mocha",
+    "name": "Dark Mocha",
+    "background": "#1c1512",
+    "text": "#f5ebe0",
+    "primary": "#d4a373",
+    "accent": "#faedcd",
+    "bg_image": ""
+  },
+  {
+    "id": "minimal_light",
+    "name": "Clean Daylight",
+    "background": "#f8fafc",
+    "text": "#0f172a",
+    "primary": "#2563eb",
+    "accent": "#3b82f6",
+    "bg_image": ""
+  },
+  {
+    "id": "pastel_pink",
+    "name": "Sakura Blossom",
+    "background": "#1f0f17",
+    "text": "#fdf2f8",
+    "primary": "#ec4899",
+    "accent": "#f472b6",
+    "bg_image": "https://images.unsplash.com/photo-1522383225653-ed111181a951?w=1000&q=80"
+  },
+  {
+    "id": "toxic_lime",
+    "name": "Toxic Lime",
+    "background": "#0b1205",
+    "text": "#f7fee7",
+    "primary": "#84cc16",
+    "accent": "#a3e635",
+    "bg_image": ""
+  },
+  {
+    "id": "slate_titanium",
+    "name": "Titanium Grey",
+    "background": "#18181b",
+    "text": "#f4f4f5",
+    "primary": "#a1a1aa",
+    "accent": "#e4e4e7",
+    "bg_image": ""
+  },
+  {
+    "id": "aurora_borealis",
+    "name": "Aurora Lights",
+    "background": "#06151a",
+    "text": "#ecfeff",
+    "primary": "#14b8a6",
+    "accent": "#2dd4bf",
+    "bg_image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1000&q=80"
+  }
+]
