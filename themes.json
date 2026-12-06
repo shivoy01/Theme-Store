@@ -1,7 +1,7 @@
 [
   {
-    "id": "midnight_neon",
-    "name": "Midnight Neon",
+    "id": "dark_01_midnight_neon",
+    "name": "Midnight Neon (Dark)",
     "background": "#090a0f",
     "text": "#ffffff",
     "primary": "#ff0055",
@@ -9,7 +9,7 @@
     "bg_image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1000&q=80"
   },
   {
-    "id": "amoled_blue",
+    "id": "dark_02_amoled_blue",
     "name": "AMOLED Electric Blue",
     "background": "#000000",
     "text": "#f8fafc",
@@ -18,7 +18,7 @@
     "bg_image": ""
   },
   {
-    "id": "royal_gold",
+    "id": "dark_03_royal_gold",
     "name": "Royal Dark Gold",
     "background": "#12100e",
     "text": "#fafaf9",
@@ -27,7 +27,7 @@
     "bg_image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1000&q=80"
   },
   {
-    "id": "cyberpunk_yellow",
+    "id": "dark_04_cyberpunk",
     "name": "Cyberpunk 2077",
     "background": "#0d0d12",
     "text": "#facc15",
@@ -36,7 +36,7 @@
     "bg_image": "https://images.unsplash.com/photo-1515630278258-407f66498911?w=1000&q=80"
   },
   {
-    "id": "emerald_forest",
+    "id": "dark_05_emerald_matrix",
     "name": "Emerald Matrix",
     "background": "#04140d",
     "text": "#ecfdf5",
@@ -45,8 +45,8 @@
     "bg_image": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=1000&q=80"
   },
   {
-    "id": "crimson_vampire",
-    "name": "Crimson Dark",
+    "id": "dark_06_crimson_blood",
+    "name": "Crimson Vampire",
     "background": "#140507",
     "text": "#fff1f2",
     "primary": "#e11d48",
@@ -54,7 +54,7 @@
     "bg_image": ""
   },
   {
-    "id": "dracula_purple",
+    "id": "dark_07_dracula_pro",
     "name": "Dracula Pro",
     "background": "#1e1f29",
     "text": "#f8f8f2",
@@ -63,7 +63,7 @@
     "bg_image": ""
   },
   {
-    "id": "sunset_orange",
+    "id": "dark_08_sunset_blaze",
     "name": "Sunset Blaze",
     "background": "#170b05",
     "text": "#fff7ed",
@@ -72,8 +72,8 @@
     "bg_image": "https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=1000&q=80"
   },
   {
-    "id": "ocean_abyss",
-    "name": "Deep Ocean",
+    "id": "dark_09_ocean_abyss",
+    "name": "Deep Ocean Abyss",
     "background": "#04121c",
     "text": "#f0f9ff",
     "primary": "#0284c7",
@@ -81,8 +81,8 @@
     "bg_image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1000&q=80"
   },
   {
-    "id": "nord_frost",
-    "name": "Nordic Frost",
+    "id": "dark_10_nordic_night",
+    "name": "Nordic Night",
     "background": "#2e3440",
     "text": "#eceff4",
     "primary": "#88c0d0",
@@ -90,8 +90,8 @@
     "bg_image": ""
   },
   {
-    "id": "synthwave_80s",
-    "name": "Synthwave Retro",
+    "id": "dark_11_synthwave",
+    "name": "Synthwave 80s",
     "background": "#1a0933",
     "text": "#ffffff",
     "primary": "#f43f5e",
@@ -99,8 +99,8 @@
     "bg_image": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1000&q=80"
   },
   {
-    "id": "spotify_dark",
-    "name": "Groove Green",
+    "id": "dark_12_groove_green",
+    "name": "Groove Dark Green",
     "background": "#121212",
     "text": "#ffffff",
     "primary": "#1db954",
@@ -108,8 +108,8 @@
     "bg_image": ""
   },
   {
-    "id": "netflix_cinema",
-    "name": "Cinema Red",
+    "id": "dark_13_cinema_red",
+    "name": "Cinema Theater Red",
     "background": "#0a0a0a",
     "text": "#ffffff",
     "primary": "#e50914",
@@ -117,8 +117,8 @@
     "bg_image": ""
   },
   {
-    "id": "lavender_dream",
-    "name": "Cosmic Lavender",
+    "id": "dark_14_cosmic_galaxy",
+    "name": "Cosmic Galaxy",
     "background": "#130d1f",
     "text": "#f5f3ff",
     "primary": "#8b5cf6",
@@ -126,35 +126,26 @@
     "bg_image": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=1000&q=80"
   },
   {
-    "id": "coffee_mocha",
-    "name": "Dark Mocha",
-    "background": "#1c1512",
-    "text": "#f5ebe0",
-    "primary": "#d4a373",
-    "accent": "#faedcd",
+    "id": "dark_15_aurora_lights",
+    "name": "Aurora Northern Lights",
+    "background": "#06151a",
+    "text": "#ecfeff",
+    "primary": "#14b8a6",
+    "accent": "#2dd4bf",
+    "bg_image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1000&q=80"
+  },
+  {
+    "id": "dark_16_obsidian_stealth",
+    "name": "Obsidian Stealth",
+    "background": "#0f0f11",
+    "text": "#e4e4e7",
+    "primary": "#71717a",
+    "accent": "#a1a1aa",
     "bg_image": ""
   },
   {
-    "id": "minimal_light",
-    "name": "Clean Daylight",
-    "background": "#f8fafc",
-    "text": "#0f172a",
-    "primary": "#2563eb",
-    "accent": "#3b82f6",
-    "bg_image": ""
-  },
-  {
-    "id": "pastel_pink",
-    "name": "Sakura Blossom",
-    "background": "#1f0f17",
-    "text": "#fdf2f8",
-    "primary": "#ec4899",
-    "accent": "#f472b6",
-    "bg_image": "https://images.unsplash.com/photo-1522383225653-ed111181a951?w=1000&q=80"
-  },
-  {
-    "id": "toxic_lime",
-    "name": "Toxic Lime",
+    "id": "dark_17_toxic_lime",
+    "name": "Toxic Acid Lime",
     "background": "#0b1205",
     "text": "#f7fee7",
     "primary": "#84cc16",
@@ -162,21 +153,300 @@
     "bg_image": ""
   },
   {
-    "id": "slate_titanium",
-    "name": "Titanium Grey",
-    "background": "#18181b",
-    "text": "#f4f4f5",
-    "primary": "#a1a1aa",
-    "accent": "#e4e4e7",
+    "id": "dark_18_dark_mocha",
+    "name": "Espresso Dark Mocha",
+    "background": "#1c1512",
+    "text": "#f5ebe0",
+    "primary": "#d4a373",
+    "accent": "#faedcd",
     "bg_image": ""
   },
   {
-    "id": "aurora_borealis",
-    "name": "Aurora Lights",
-    "background": "#06151a",
-    "text": "#ecfeff",
-    "primary": "#14b8a6",
-    "accent": "#2dd4bf",
-    "bg_image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1000&q=80"
+    "id": "dark_19_tokyo_night",
+    "name": "Tokyo Midnight",
+    "background": "#1a1b26",
+    "text": "#c0caf5",
+    "primary": "#7aa2f7",
+    "accent": "#bb9af7",
+    "bg_image": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1000&q=80"
+  },
+  {
+    "id": "dark_20_volcanic_lava",
+    "name": "Volcanic Magma",
+    "background": "#170705",
+    "text": "#ffedd5",
+    "primary": "#ea580c",
+    "accent": "#f97316",
+    "bg_image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1000&q=80"
+  },
+  {
+    "id": "dark_21_monokai_pro",
+    "name": "Monokai Developer",
+    "background": "#272822",
+    "text": "#f8f8f2",
+    "primary": "#a6e22e",
+    "accent": "#f92672",
+    "bg_image": ""
+  },
+  {
+    "id": "dark_22_velvet_plum",
+    "name": "Velvet Royal Plum",
+    "background": "#18081c",
+    "text": "#fae8ff",
+    "primary": "#d946ef",
+    "accent": "#e879f9",
+    "bg_image": ""
+  },
+  {
+    "id": "dark_23_midnight_forest",
+    "name": "Misty Pine Forest",
+    "background": "#0a140f",
+    "text": "#e2e8f0",
+    "primary": "#22c55e",
+    "accent": "#4ade80",
+    "bg_image": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1000&q=80"
+  },
+  {
+    "id": "dark_24_starry_cosmos",
+    "name": "Deep Space Nebula",
+    "background": "#050714",
+    "text": "#f1f5f9",
+    "primary": "#6366f1",
+    "accent": "#818cf8",
+    "bg_image": "https://images.unsplash.com/photo-1462332420958-a05d1e002413?w=1000&q=80"
+  },
+  {
+    "id": "dark_25_carbon_amber",
+    "name": "Carbon Fiber Amber",
+    "background": "#111111",
+    "text": "#fef3c7",
+    "primary": "#f59e0b",
+    "accent": "#fbbf24",
+    "bg_image": ""
+  },
+  {
+    "id": "light_26_pure_daylight",
+    "name": "Pure Daylight (Light)",
+    "background": "#ffffff",
+    "text": "#0f172a",
+    "primary": "#2563eb",
+    "accent": "#3b82f6",
+    "bg_image": ""
+  },
+  {
+    "id": "light_27_sky_breeze",
+    "name": "Sky Breeze",
+    "background": "#f0f9ff",
+    "text": "#0c4a6e",
+    "primary": "#0284c7",
+    "accent": "#38bdf8",
+    "bg_image": "https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?w=1000&q=80"
+  },
+  {
+    "id": "light_28_mint_fresh",
+    "name": "Mint Leaf Fresh",
+    "background": "#f0fdf4",
+    "text": "#064e3b",
+    "primary": "#059669",
+    "accent": "#10b981",
+    "bg_image": ""
+  },
+  {
+    "id": "light_29_sakura_blossom",
+    "name": "Sakura Pink Blossom",
+    "background": "#fff1f2",
+    "text": "#881337",
+    "primary": "#e11d48",
+    "accent": "#f43f5e",
+    "bg_image": "https://images.unsplash.com/photo-1522383225653-ed111181a951?w=1000&q=80"
+  },
+  {
+    "id": "light_30_warm_cream",
+    "name": "Warm Paper Cream",
+    "background": "#fdfbf7",
+    "text": "#292524",
+    "primary": "#d97706",
+    "accent": "#f59e0b",
+    "bg_image": ""
+  },
+  {
+    "id": "light_31_lavender_mist",
+    "name": "Lavender Mist",
+    "background": "#f5f3ff",
+    "text": "#2e1065",
+    "primary": "#7c3aed",
+    "accent": "#8b5cf6",
+    "bg_image": "https://images.unsplash.com/photo-1557683316-973673baf926?w=1000&q=80"
+  },
+  {
+    "id": "light_32_peach_sorbet",
+    "name": "Peach Sunset Light",
+    "background": "#fff7ed",
+    "text": "#431407",
+    "primary": "#ea580c",
+    "accent": "#fb923c",
+    "bg_image": ""
+  },
+  {
+    "id": "light_33_silver_frost",
+    "name": "Minimal Silver Frost",
+    "background": "#f4f4f5",
+    "text": "#18181b",
+    "primary": "#18181b",
+    "accent": "#52525b",
+    "bg_image": ""
+  },
+  {
+    "id": "light_34_turquoise_lagoon",
+    "name": "Turquoise Lagoon",
+    "background": "#ecfeff",
+    "text": "#164e63",
+    "primary": "#0891b2",
+    "accent": "#06b6d4",
+    "bg_image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&q=80"
+  },
+  {
+    "id": "light_35_lemon_zest",
+    "name": "Sunny Lemon Zest",
+    "background": "#fefce8",
+    "text": "#422006",
+    "primary": "#ca8a04",
+    "accent": "#eab308",
+    "bg_image": ""
+  },
+  {
+    "id": "light_36_matcha_latte",
+    "name": "Matcha Green Tea",
+    "background": "#f7fee7",
+    "text": "#1a2e05",
+    "primary": "#65a30d",
+    "accent": "#84cc16",
+    "bg_image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1000&q=80"
+  },
+  {
+    "id": "light_37_cotton_candy",
+    "name": "Pastel Cotton Candy",
+    "background": "#fdf4ff",
+    "text": "#4a044e",
+    "primary": "#c026d3",
+    "accent": "#e879f9",
+    "bg_image": "https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=1000&q=80"
+  },
+  {
+    "id": "light_38_sand_dune",
+    "name": "Desert Sand Beige",
+    "background": "#faf5ef",
+    "text": "#3f2e21",
+    "primary": "#9a6b43",
+    "accent": "#c08c5d",
+    "bg_image": ""
+  },
+  {
+    "id": "light_39_indigo_cloud",
+    "name": "Indigo Cloud",
+    "background": "#eef2ff",
+    "text": "#1e1b4b",
+    "primary": "#4f46e5",
+    "accent": "#6366f1",
+    "bg_image": ""
+  },
+  {
+    "id": "light_40_arctic_snow",
+    "name": "Arctic Snow White",
+    "background": "#eceff4",
+    "text": "#2e3440",
+    "primary": "#5e81ac",
+    "accent": "#81a1c1",
+    "bg_image": "https://images.unsplash.com/photo-1483664852095-d6cc6870702d?w=1000&q=80"
+  },
+  {
+    "id": "light_41_rose_quartz",
+    "name": "Rose Quartz Pastel",
+    "background": "#fff5f7",
+    "text": "#521b41",
+    "primary": "#d53f8c",
+    "accent": "#ed64a6",
+    "bg_image": ""
+  },
+  {
+    "id": "light_42_vanilla_milk",
+    "name": "Vanilla Almond",
+    "background": "#fffbeb",
+    "text": "#451a03",
+    "primary": "#b45309",
+    "accent": "#d97706",
+    "bg_image": ""
+  },
+  {
+    "id": "light_43_spring_meadow",
+    "name": "Spring Blossom Meadow",
+    "background": "#f2fbf5",
+    "text": "#14532d",
+    "primary": "#16a34a",
+    "accent": "#22c55e",
+    "bg_image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1000&q=80"
+  },
+  {
+    "id": "light_44_coral_reef",
+    "name": "Soft Coral Reef",
+    "background": "#fff5f5",
+    "text": "#742a2a",
+    "primary": "#e53e3e",
+    "accent": "#fc8181",
+    "bg_image": ""
+  },
+  {
+    "id": "light_45_glacier_ice",
+    "name": "Glacier Crystal Ice",
+    "background": "#f0fdfa",
+    "text": "#134e4a",
+    "primary": "#0d9488",
+    "accent": "#14b8a6",
+    "bg_image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1000&q=80"
+  },
+  {
+    "id": "light_46_lilac_breeze",
+    "name": "Soft Lilac Breeze",
+    "background": "#faf5ff",
+    "text": "#3b0764",
+    "primary": "#9333ea",
+    "accent": "#a855f7",
+    "bg_image": ""
+  },
+  {
+    "id": "light_47_cappuccino_foam",
+    "name": "Cappuccino Latte",
+    "background": "#f5f0eb",
+    "text": "#2c1e16",
+    "primary": "#78350f",
+    "accent": "#92400e",
+    "bg_image": ""
+  },
+  {
+    "id": "light_48_azure_horizon",
+    "name": "Azure Blue Horizon",
+    "background": "#eff6ff",
+    "text": "#1e3a8a",
+    "primary": "#1d4ed8",
+    "accent": "#3b82f6",
+    "bg_image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000&q=80"
+  },
+  {
+    "id": "light_49_pistachio_cream",
+    "name": "Pistachio Ice Cream",
+    "background": "#f4fce3",
+    "text": "#2b4212",
+    "primary": "#5c940d",
+    "accent": "#74b816",
+    "bg_image": ""
+  },
+  {
+    "id": "light_50_pearl_minimal",
+    "name": "Pearl White Minimal",
+    "background": "#fafafa",
+    "text": "#171717",
+    "primary": "#404040",
+    "accent": "#737373",
+    "bg_image": ""
   }
 ]
